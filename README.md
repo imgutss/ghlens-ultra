@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/avatar.png" width="110" alt="GitHub Lens Ultra">
-
-# GitHub Lens Ultra
-
-رصدخانهٔ اوپن‌سورس در تلگرام — کشف، کاوش عمیق، ساخت پروژه و رادار زنده
+<img src="docs/assets/banner.svg" width="100%" alt="GitHub Lens Ultra">
 
 <img src="docs/assets/hero.jpg" width="100%" alt="ربات GitHub Lens Ultra">
 
@@ -35,11 +31,11 @@
 
 </div>
 
-<table>
-<tr><td align="center"><b>کشف هوشمند</b><br>جست‌وجو، داغ‌ترین‌ها، مرور و گنج پنهان</td><td align="center"><b>کاوش عمیق</b><br>پروندهٔ کامل هر مخزن در ۱۲ تب ریچ</td></tr>
-<tr><td align="center"><b>دستیار هوش مصنوعی</b><br>پرسش با دادهٔ زنده و گفت‌وگو با مخزن</td><td align="center"><b>ساخت پروژه و ورک‌فلو</b><br>صف ساخت، تست و تحویل ZIP</td></tr>
-<tr><td align="center"><b>رادار زندهٔ اینترنت آزاد</b><br>۲۰ پروژهٔ رسمی با دادهٔ زنده</td><td align="center"><b>دانلود و امنیت</b><br>دانلود مخزن و اسکن امنیتی</td></tr>
-</table>
+<div align="center">
+
+<img src="docs/assets/features.svg" width="100%" alt="قابلیت‌های اصلی GitHub Lens Ultra">
+
+</div>
 
 
 <div dir="rtl">
@@ -53,9 +49,9 @@
 <div dir="ltr">
 
 ```text
-https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ریچ
-/appgen یک API سبک با FastAPI   →  صف ساخت → تست → تحویل ZIP
-/netradar                       →  رادار زندهٔ اینترنت آزاد
+https://github.com/owner/repo
+/appgen a light FastAPI service
+/netradar
 ```
 
 </div>
@@ -65,7 +61,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 ۱۷۷ ابزار و امکان در ۱۱ بخش — هر بخش را باز کن تا همه‌چیز را با اسم و فرمانش ببینی.
 
 <details>
-<summary><b>صفحهٔ اصلی</b> — ۱۳ دکمه، هر کدام با توضیح خودش (14)</summary>
+<summary><b>صفحهٔ اصلی</b> · 14 مورد — ۱۳ دکمه، هر کدام با توضیح خودش</summary>
 
 - پروژه‌ات را معرفی کن — `/project`
 - اهدای کلید هوش مصنوعی — `/keys`
@@ -85,7 +81,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>کشف و جست‌وجو</b> — پیدا کردن پروژه، از هر زاویه (19)</summary>
+<summary><b>کشف و جست‌وجو</b> · 19 مورد — پیدا کردن پروژه، از هر زاویه</summary>
 
 **جست‌وجو**
 
@@ -118,7 +114,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>کاوش عمیق مخزن</b> — پروندهٔ کامل هر مخزن در ۱۲ تب ریچ (23)</summary>
+<summary><b>کاوش عمیق مخزن</b> · 23 مورد — پروندهٔ کامل هر مخزن در ۱۲ تب ریچ</summary>
 
 **۱۲ تب**
 
@@ -155,7 +151,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>دستیار هوش مصنوعی و ساخت</b> — سؤال بپرس، یا بگو بسازد (17)</summary>
+<summary><b>دستیار هوش مصنوعی و ساخت</b> · 17 مورد — سؤال بپرس، یا بگو بسازد</summary>
 
 **دستیار**
 
@@ -183,7 +179,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>دانلود و امنیت</b> — گرفتن فایل، سنجیدن خطر (12)</summary>
+<summary><b>دانلود و امنیت</b> · 12 مورد — گرفتن فایل، سنجیدن خطر</summary>
 
 **دانلود**
 
@@ -206,7 +202,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>جعبه‌ابزار</b> — ۱۹ ابزار کاربردی، بدون خروج از تلگرام (19)</summary>
+<summary><b>جعبه‌ابزار</b> · 19 مورد — ۱۹ ابزار کاربردی، بدون خروج از تلگرام</summary>
 
 **شبکه**
 
@@ -239,7 +235,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>بخش‌های بیشتر</b> — استودیو، رادار زنده و راهنما (29)</summary>
+<summary><b>بخش‌های بیشتر</b> · 29 مورد — استودیو، رادار زنده و راهنما</summary>
 
 **استودیوی سردبیری کانال**
 
@@ -285,7 +281,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>هاب و کانال‌ها</b> — رصد خودکار، انتشار با تأیید تو (10)</summary>
+<summary><b>هاب و کانال‌ها</b> · 10 مورد — رصد خودکار، انتشار با تأیید تو</summary>
 
 **هاب**
 
@@ -306,7 +302,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>حساب، پروفایل و مشارکت</b> — حساب تو، سلیقهٔ تو (14)</summary>
+<summary><b>حساب، پروفایل و مشارکت</b> · 14 مورد — حساب تو، سلیقهٔ تو</summary>
 
 - پروفایل و نشان‌ها — `/profile`
 - داشبورد و آمار مصرف — `/dashboard`
@@ -326,7 +322,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>مینی‌اپ «لنز»</b> — همان ربات، در یک اپ تمام‌صفحه (10)</summary>
+<summary><b>مینی‌اپ «لنز»</b> · 10 مورد — همان ربات، در یک اپ تمام‌صفحه</summary>
 
 **بخش‌ها**
 
@@ -347,7 +343,7 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </details>
 
 <details>
-<summary><b>تجربهٔ کاربری و نکته‌ها</b> — جزئیاتی که حس خوب می‌سازند (10)</summary>
+<summary><b>تجربهٔ کاربری و نکته‌ها</b> · 10 مورد — جزئیاتی که حس خوب می‌سازند</summary>
 
 - ریچ‌مسیج در همهٔ بخش‌ها
 - متن هر صفحه دقیقاً بر اساس دکمه‌هایش
@@ -365,15 +361,9 @@ https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ری
 </div>
 
 <div align="center">
-```mermaid
-flowchart LR
-  U[Telegram user] --> W[Cloudflare Worker]
-  W --> GH[GitHub API]
-  W --> D1[(D1)]
-  W --> KV[(KV)]
-  W --> Q[Queues]
-  W --> AI[Workers AI]
-```
+
+<img src="docs/assets/architecture.svg" width="100%" alt="معماری GitHub Lens Ultra">
+
 </div>
 
 <div dir="rtl">

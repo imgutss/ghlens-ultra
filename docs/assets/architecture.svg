@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" rx="24" fill="#07130d"/>
+<text x="600" y="48" text-anchor="middle" direction="rtl" font-family="Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#ffffff">معماری</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+<rect x="40" y="115" width="190" height="80" rx="16" fill="#0b2116" stroke="#2bff88" stroke-width="2"/><text x="135" y="162" fill="#fff">Telegram</text>
+<rect x="330" y="105" width="250" height="100" rx="16" fill="#0a3d24" stroke="#2bff88" stroke-width="3"/><text x="455" y="150" fill="#fff">Cloudflare Worker</text><text x="455" y="180" font-size="16" fill="#a9d8bc">bot + mini app</text>
+<rect x="680" y="40" width="200" height="62" rx="14" fill="#0b2116" stroke="#1d5c3a" stroke-width="2"/><text x="780" y="79" fill="#fff">GitHub API</text>
+<rect x="680" y="120" width="200" height="62" rx="14" fill="#0b2116" stroke="#1d5c3a" stroke-width="2"/><text x="780" y="159" fill="#fff">D1 · KV</text>
+<rect x="680" y="200" width="200" height="62" rx="14" fill="#0b2116" stroke="#1d5c3a" stroke-width="2"/><text x="780" y="239" fill="#fff">Queues</text>
+<rect x="960" y="120" width="200" height="62" rx="14" fill="#0b2116" stroke="#1d5c3a" stroke-width="2"/><text x="1060" y="159" fill="#fff">Workers AI</text></g>
+<g stroke="#2bff88" stroke-width="3" fill="none"><path d="M230 155 H330"/><path d="M580 135 L680 75"/><path d="M580 155 H680"/><path d="M580 180 L680 230"/><path d="M880 151 H960"/></g>
+</svg>
