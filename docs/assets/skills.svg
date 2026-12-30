@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04150c"/><stop offset="1" stop-color="#0a3d24"/></linearGradient></defs>
+<rect width="1200" height="300" rx="28" fill="url(#g)"/>
+<rect x="24" y="24" width="1152" height="252" rx="20" fill="none" stroke="#2bff88" stroke-opacity=".45" stroke-width="2"/>
+<text x="600" y="105" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" fill="#eafff2">🧩 Find Agent Skills</text>
+<text x="600" y="160" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" fill="#9fe8c0">24 domains · verified SKILL.md only · refreshed daily from GitHub</text>
+<text x="600" y="215" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#2bff88">Domain first → overview → install only that skill (ZIP in a rich message)</text>
+</svg>

@@ -66,6 +66,12 @@ tab: image card, AI analysis, download, save, subscribe, and repo card.
 | `/appgen <description>` | **Build a complete project**: queued with a visible position, built and tested, ZIP delivered in the bot. Quota: 2/day |
 | `/workflow <description>` | **Build a GitHub Actions workflow**: file delivered in the bot. Quota: 5/day |
 
+## Find agent skills · پیدا کردن اسکیل‌ها
+
+| Command | What it does |
+|---|---|
+| `/skills` | Open the skills finder: pick one of 24 domains (or hottest / today's freshest / search), browse verified `SKILL.md` skills refreshed daily from GitHub, open a repo's overview, and install only that skill as a ZIP inside a rich message. Also a Skills tab in the Lens mini app. |
+
 ## Download & security · دانلود و امنیت
 
 | Command | Description |

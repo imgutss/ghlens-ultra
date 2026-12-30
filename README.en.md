@@ -4,7 +4,7 @@
 
 # GitHub Lens Ultra
 
-**An open-source observatory inside Telegram: discovery, deep repo dossiers, AI assistance, complete project and workflow building, security, downloads, and a live free-internet radar.**
+**An open-source observatory inside Telegram: discovery, deep repo dossiers, AI assistance, complete project and workflow building, security, downloads, a live free-internet radar, and a daily-refreshed agent-skills finder.**
 
 **Cloudflare Workers · D1 · KV · Queues · Durable Objects · Workers AI**
 
@@ -33,6 +33,18 @@ react state management          →  hybrid semantic + lexical search
 /appgen a light FastAPI API     →  build queue → tests → ZIP in the bot
 /netradar                       →  live free-internet radar
 ```
+
+## Find agent skills 🧩
+
+<img src="docs/assets/skills.svg" width="100%" alt="Find agent skills">
+
+From the bot's main page or the mini app's **Skills** tab (after Home, before
+Explore): pick a domain first (**24 domains**), then browse only verified
+skills — every repo is checked for a real `SKILL.md` before it is listed, and
+the data refreshes **daily** from GitHub. Tapping a repo opens its 12-tab
+overview; **Install skill** zips only that skill and delivers it inside a rich
+message. The mini app shows image cards with a ~5-line "what is this skill
+for?" and Explore-style pagination. Direct command: `/skills`.
 
 ## Features at a glance
 

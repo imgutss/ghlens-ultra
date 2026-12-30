@@ -66,7 +66,20 @@ The two build sections run on a queue:
 - Jobs are stored in D1 (`guts_jobs`) with status tracking; delivery happens
   through the bot, and the status message is updated on completion or failure.
 
-## 6. Download & security
+## 6. Find agent skills (`/skills`)
+
+- Main-page section in the bot; tapping it asks for a domain first — 24
+  domains plus hottest, today's freshest, and free search.
+- Only verified skills: a repo is listed only if its tree really contains a
+  `SKILL.md`; data comes live from GitHub and refreshes daily (cached, with
+  manual refresh and pagination).
+- Tapping a repo opens the same 12-tab rich overview; **Install skill**
+  downloads only that skill's folder as a ZIP inside a rich message.
+- Mini app: Skills tab after Home and before Explore, domain chips, search,
+  image cards with a ~5-line "what is this skill for?", Explore-style
+  pagination, and the same one-skill install.
+
+## 7. Download & security
 
 - `/dl owner/repo` with `@ref` (branch/tag) and `zip`/`tar` format; large files
   are cached and split automatically for Telegram's upload cap.
@@ -74,7 +87,7 @@ The two build sections run on a queue:
   known vulnerabilities; `/secrets` leaked key/secret hunt; `/cve` latest
   advisories.
 
-## 7. Toolbox
+## 8. Toolbox
 
 - Package conversion deb/rpm/arch/apk (`/tools`).
 - IP, domain, and ASN lookup with location and organization (`/ip`, `/asn`).
@@ -82,7 +95,7 @@ The two build sections run on a queue:
   JSON, gitignore, SemVer, colors — with `/cron`, `/cidr`, `/hash`, `/jwt`
   shortcuts.
 
-## 8. Live free-internet radar (`/netradar`)
+## 9. Live free-internet radar (`/netradar`)
 
 Rebuilt as a live section, not a static list:
 
@@ -110,7 +123,7 @@ Rebuilt as a live section, not a static list:
 - Anti-duplicate log per date/slot/user and opt-out («دیگه نفرست») are enforced;
   eligible recipients only (not banned, recently active, not opted out).
 
-## 10. Hub, channels & studio
+## 11. Hub, channels & studio
 
 - **Hub** (`/hub`): watch important repos — real-changes digest every night at
   **22:00 Tehran**, instant major-release and
@@ -120,7 +133,7 @@ Rebuilt as a live section, not a static list:
 - **Channel Editorial Studio** (`/postmaker`): build a rich channel post from
   any repo or topic. Publishing always happens only with the owner's approval.
 
-## 11. Account & contributing
+## 12. Account & contributing
 
 - Profile, dashboard, badges, usage stats (`/profile`, `/dashboard`).
 - Favorites, subscriptions, topic interests (`/favorites`, `/subs`, `/interests`).
@@ -130,7 +143,7 @@ Rebuilt as a live section, not a static list:
   `/firstpr`); duplicate menu entries were removed so each section lives in
   its own place (dashboard inside profile, contribution in its own section).
 
-## 12. Lens mini app (`/app`)
+## 13. Lens mini app (`/app`)
 
 - Opens from the Lens button beside the message box, on the user's own account
   and data (Telegram `initData` identity; open it from inside the bot).

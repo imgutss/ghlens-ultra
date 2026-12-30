@@ -2,6 +2,17 @@
 
 Notable changes to the bot and this repository. Dates are Asia/Tehran.
 
+## 2026-12-31 — Find agent skills
+
+- New main-page bot section «پیدا کردن اسکیل‌ها» (`/skills`): domain-first
+  picker with 24 domains, only verified `SKILL.md` skills from GitHub,
+  daily refresh, pagination, repo overview on tap, and an install button
+  that downloads only that skill as a ZIP inside a rich message.
+- New Skills tab in the Lens mini app (after Home, before Explore): domain
+  chips, search, image cards with a ~5-line "what is this skill for?",
+  Explore-style pagination, and one-skill install.
+- README, English README, FEATURES and COMMANDS updated with the section.
+
 ## 2026-12-30 — Repository refresh
 
 - README rewritten from zero to match the current bot (Persian primary,
