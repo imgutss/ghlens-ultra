@@ -1,193 +1,407 @@
-<div align="center" dir="rtl">
+<div align="center">
 
-<img src="docs/assets/avatar.png" width="118" alt="GitHub Lens Ultra">
+<img src="docs/assets/avatar.png" width="110" alt="GitHub Lens Ultra">
 
 # GitHub Lens Ultra
 
-**کاوش، تحلیل، ترجمه، امنیت و دانلود اوپن‌سورس — به‌همراه هاب رویدادمحور با دروازهٔ تأیید انسانی.**
+رصدخانهٔ اوپن‌سورس در تلگرام — کشف، کاوش عمیق، ساخت پروژه و رادار زنده
 
-**Cloudflare Workers · D1 · KV · Queues · Durable Objects · Workers AI**
+<img src="docs/assets/hero.jpg" width="100%" alt="ربات GitHub Lens Ultra">
 
-[![CI](https://github.com/imgutss/ghlens-ultra/actions/workflows/ci.yml/badge.svg)](https://github.com/imgutss/ghlens-ultra/actions/workflows/ci.yml)
-[![Deploy](https://github.com/imgutss/ghlens-ultra/actions/workflows/deploy.yml/badge.svg)](https://github.com/imgutss/ghlens-ultra/actions/workflows/deploy.yml)
-[![tests](https://img.shields.io/badge/tests-485%20passing-3fb950?style=flat-square)](#دروازهٔ-کیفیت)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers-f38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
-[![D1](https://img.shields.io/badge/D1-33%20tables-0b7285?style=flat-square)](schema/d1.sql)
-[![MIT](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](LICENSE)
+<br>
 
-<img src="docs/assets/hero.jpg" width="620" alt="GitHub Lens Ultra">
+[![Telegram](https://img.shields.io/badge/Telegram-%40Gitguts__bot-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Gitguts_bot)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![MIT](https://img.shields.io/badge/license-MIT-2ea043?style=for-the-badge)](LICENSE)
 
-**[ربات](https://t.me/Gitguts_bot)** · **[سلامت زنده](https://ghlens-ultra.gitguts.workers.dev/health)** · **[راهنامهٔ فارسی](docs/USAGE-FA.md)** · **[معماری](docs/ARCHITECTURE.md)** · **[هاب](docs/HUB-OS.md)** · **[توکن کلودفلر](docs/CF-TOKEN-FA.md)**
+[![ربات تلگرام](https://img.shields.io/badge/%D8%B1%D8%A8%D8%A7%D8%AA-%40Gitguts__bot-0a3d24?style=for-the-badge&logo=telegram&logoColor=2bff88)](https://t.me/Gitguts_bot)
+[![فرمان‌ها](https://img.shields.io/badge/%D9%81%D8%B1%D9%85%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7-docs-0a3d24?style=for-the-badge&logo=readme&logoColor=2bff88)](docs/COMMANDS.md)
+[![قابلیت‌ها](https://img.shields.io/badge/%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7-docs-0a3d24?style=for-the-badge&logo=sparkles&logoColor=2bff88)](docs/FEATURES.md)
+[![معماری](https://img.shields.io/badge/%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-docs-0a3d24?style=for-the-badge&logo=cloudflare&logoColor=2bff88)](docs/ARCHITECTURE.md)
+[![English](https://img.shields.io/badge/English-README-0a3d24?style=for-the-badge&logo=github&logoColor=2bff88)](README.en.md)
 
+</div>
+
+<div dir="rtl" align="center">
+
+## یک ربات، تمام گیت‌هاب
+
+لینک یک مخزن را بفرست، پروندهٔ کاملش را در **۱۲ تب ریچ‌مسیج** بگیر.
+موضوع بنویس تا پروژه پیدا کند، سؤال بپرس تا با دادهٔ زنده جواب بدهد،
+یا بگو چه می‌خواهی تا ساخته، تست و به‌صورت **ZIP** تحویل داده شود.
+
+**۱۲** تب کاوش عمیق · **۱۹** ابزار جعبه‌ابزار · **۲۰** پروژهٔ رادار زنده · **177** ابزار و امکان
+
+</div>
+
+<table>
+<tr><td align="center"><b>کشف هوشمند</b><br>جست‌وجو، داغ‌ترین‌ها، مرور و گنج پنهان</td><td align="center"><b>کاوش عمیق</b><br>پروندهٔ کامل هر مخزن در ۱۲ تب ریچ</td></tr>
+<tr><td align="center"><b>دستیار هوش مصنوعی</b><br>پرسش با دادهٔ زنده و گفت‌وگو با مخزن</td><td align="center"><b>ساخت پروژه و ورک‌فلو</b><br>صف ساخت، تست و تحویل ZIP</td></tr>
+<tr><td align="center"><b>رادار زندهٔ اینترنت آزاد</b><br>۲۰ پروژهٔ رسمی با دادهٔ زنده</td><td align="center"><b>دانلود و امنیت</b><br>دانلود مخزن و اسکن امنیتی</td></tr>
+</table>
+
+
+<div dir="rtl">
+
+## در سه قدم
+
+**۱. بفرست** — لینک مخزن، `owner/repo`، یک موضوع یا سؤال مستقیم.
+**۲. ببین** — پروندهٔ ۱۲ تبی، نتایج زنده و دکمه‌های تحلیل، دانلود و ذخیره.
+**۳. بساز** — پروژه یا ورک‌فلو درخواست بده و فایل آماده را در همان چت تحویل بگیر.
+
+<div dir="ltr">
+
+```text
+https://github.com/owner/repo   →  پروندهٔ کامل در ۱۲ تب ریچ
+/appgen یک API سبک با FastAPI   →  صف ساخت → تست → تحویل ZIP
+/netradar                       →  رادار زندهٔ اینترنت آزاد
+```
+
+</div>
+
+## همهٔ ابزارها و امکانات
+
+۱۷۷ ابزار و امکان در ۱۱ بخش — هر بخش را باز کن تا همه‌چیز را با اسم و فرمانش ببینی.
+
+<details>
+<summary><b>صفحهٔ اصلی</b> — ۱۳ دکمه، هر کدام با توضیح خودش (14)</summary>
+
+- پروژه‌ات را معرفی کن — `/project`
+- اهدای کلید هوش مصنوعی — `/keys`
+- جست‌وجوی هوشمند — `/search`
+- داغ‌ترین‌ها — `/trending`
+- مرور مخزن‌ها — `/browse`
+- اکتشاف گنج پنهان — `/gems`
+- کاوش عمیق — `/scout`
+- دستیار هوش مصنوعی
+- جعبه‌ابزار — `/tools`
+- پروفایل من — `/profile`
+- هاب — `/hub`
+- کانال‌های من — `/channels`
+- Language — `/language`
+- بخش‌های بیشتر
+
+</details>
+
+<details>
+<summary><b>کشف و جست‌وجو</b> — پیدا کردن پروژه، از هر زاویه (19)</summary>
+
+**جست‌وجو**
+
+- جست‌وجوی هیبرید معنایی و متنی — `/search`
+- ترجمهٔ خودکار درخواست
+- فیلترهای پیشرفته
+
+**داغ‌ترین‌ها**
+
+- امروز · هفته · ماه · همیشه — `/trending`
+- بیشترین رشد واقعی
+- موشک‌های تازه
+- فیلتر زبان
+- نمودار هفتگی
+- توضیح هوش مصنوعی
+
+**مرور و کشف**
+
+- مرور دسته‌بندی‌شده — `/browse`
+- گنج پنهان — `/gems`
+- کشف تصادفی — `/random`
+- فید شخصی — `/feed`
+- مشابه — `/similar`
+- نقشهٔ موضوعی — `/map`
+- مرور سازمان‌ها
+- توسعه‌دهنده‌ها
+- سفر در زمان
+- لیست‌های Awesome
+
+</details>
+
+<details>
+<summary><b>کاوش عمیق مخزن</b> — پروندهٔ کامل هر مخزن در ۱۲ تب ریچ (23)</summary>
+
+**۱۲ تب**
+
+- نمای کلی
+- رشد
+- زبان‌ها
+- جامعه
+- ریلیزها
+- ایشوها
+- PRها
+- کامیت‌ها
+- بهداشت و CI
+- امنیت
+- چنج‌لاگ
+- مشارکت
+
+**دکمه‌های هر تب**
+
+- کارت تصویری
+- تحلیل هوش مصنوعی
+- دانلود
+- ذخیره
+- اشتراک
+- کارت مخزن
+
+**ابزارهای پرونده**
+
+- مقایسهٔ دو مخزن — `/compare`
+- چنج‌لاگ — `/changelog`
+- نمودار رشد — `/chart`
+- درخت فایل‌ها — `/files`
+- کارت اشتراک‌گذاری — `/card`
+
+</details>
+
+<details>
+<summary><b>دستیار هوش مصنوعی و ساخت</b> — سؤال بپرس، یا بگو بسازد (17)</summary>
+
+**دستیار**
+
+- پرسش با دادهٔ زنده — `/ask`
+- گفت‌وگو با مخزن و ذکر منبع — `/repochat`
+- تحلیل ساختاریافته — `/ai`
+- ترجمهٔ README — `/translate`
+- توضیح کد — `/code`
+- بازبینی PR — `/review`
+- توضیح معماری — `/arch`
+- گفت‌وگوی جدید
+- پاک‌کردن حافظه
+
+**ساخت**
+
+- ساخت پروژهٔ کامل — `/appgen`
+- صف با جایگاه مشخص
+- ساخت و تست خودکار
+- تحویل ZIP در ربات
+- سهمیه: ۲ پروژه در روز
+- ساخت ورک‌فلو — `/workflow`
+- ورک‌فلوی GitHub Actions
+- سهمیه: ۵ ورک‌فلو در روز
+
+</details>
+
+<details>
+<summary><b>دانلود و امنیت</b> — گرفتن فایل، سنجیدن خطر (12)</summary>
+
+**دانلود**
+
+- دانلود مخزن — `/dl`
+- شاخه یا تگ با @ref
+- قالب zip یا tar
+- کش و تقسیم خودکار فایل بزرگ
+- دانلود دارایی‌ها و نسخهٔ نصبی
+- دانلودهای اخیر
+
+**امنیت**
+
+- اسکن کامل با نمره — `/scan`
+- وابستگی‌ها و OSV — `/security`
+- شکار کلید لو‌رفته — `/secrets`
+- هشدارهای CVE — `/cve`
+- پیشنهاد اصلاح
+- تاریخچهٔ اسکن‌ها
+
+</details>
+
+<details>
+<summary><b>جعبه‌ابزار</b> — ۱۹ ابزار کاربردی، بدون خروج از تلگرام (19)</summary>
+
+**شبکه**
+
+- استعلام IP و دامنه — `/ip`
+- موقعیت IP
+- رکوردهای DNS
+- ASN و رنج — `/asn`
+- گواهی TLS
+
+**پکیج لینوکس**
+
+- تبدیل deb و rpm و Arch و apk — `/tools`
+- متادیتای پکیج
+
+**توسعه‌دهنده**
+
+- کرون‌ساز — `/cron`
+- تست رجکس
+- CIDR — `/cidr`
+- JWT — `/jwt`
+- Base64 و Hex و URL
+- هش — `/hash`
+- UUID و ULID و NanoID
+- تایم‌استمپ
+- JSON
+- gitignore ساز
+- SemVer
+- ابزار رنگ و کنتراست WCAG
+
+</details>
+
+<details>
+<summary><b>بخش‌های بیشتر</b> — استودیو، رادار زنده و راهنما (29)</summary>
+
+**استودیوی سردبیری کانال**
+
+- پست ریچ از هر مخزن یا موضوع — `/postmaker`
+- انتشار فقط با تأیید تو
+
+**رادار زندهٔ اینترنت آزاد**
+
+- ۲۰ پروژهٔ رسمی با ستاره و ریلیز زنده — `/netradar`
+- هسته‌ها · کلاینت‌ها · DNS و ابزار · سنجش
+- تازه‌های در حال تغییر
+- منبع‌های رسمی: OONI · IODA · Cloudflare Radar · Tor Bridges · Psiphon
+- دانلود مستقیم
+- تازه‌سازی زنده
+
+**پروژه‌های رادار**
+
+- Xray-core
+- sing-box
+- mihomo
+- Hysteria
+- shadowsocks-rust
+- v2ray-core
+- v2rayNG
+- Hiddify
+- Karing
+- Lantern
+- Throne
+- dnscrypt-proxy
+- cloudflared
+- 3x-ui
+- LibreSpeed
+- Tor
+- net4people
+- sing-box Android
+- AdGuard Home
+- OONI Probe
+
+**راهنما**
+
+- راهنمای ۱۲ بخشی — `/help`
+
+</details>
+
+<details>
+<summary><b>هاب و کانال‌ها</b> — رصد خودکار، انتشار با تأیید تو (10)</summary>
+
+**هاب**
+
+- خلاصهٔ شبانه ساعت ۲۲ — `/hub`
+- هشدار فوری ریلیز مهم
+- هشدار امنیت
+- رادار موضوعی
+- قانون با جمله
+- گزارش جمعه
+
+**کانال‌ها**
+
+- اتصال یک‌بارهٔ کانال — `/channels`
+- کانال پیش‌فرض
+- معرفی پروژه — `/project`
+- استودیو و هاب از همان کانال
+
+</details>
+
+<details>
+<summary><b>حساب، پروفایل و مشارکت</b> — حساب تو، سلیقهٔ تو (14)</summary>
+
+- پروفایل و نشان‌ها — `/profile`
+- داشبورد و آمار مصرف — `/dashboard`
+- علاقه‌مندی‌ها — `/favorites`
+- اشتراک‌ها — `/subs`
+- علاقه‌مندی‌های موضوعی — `/interests`
+- اتصال گیت‌هاب — `/connect`
+- اهدای کلید — `/keys`
+- برترین‌ها — `/leaderboard`
+- دعوت دوستان — `/refer`
+- پلن‌ها — `/plan`
+- فرصت مشارکت — `/contribute`
+- ایشوها — `/issues`
+- اولین PR — `/firstpr`
+- پنج زبان — `/language`
+
+</details>
+
+<details>
+<summary><b>مینی‌اپ «لنز»</b> — همان ربات، در یک اپ تمام‌صفحه (10)</summary>
+
+**بخش‌ها**
+
+- خانه
+- کشف
+- ابزارها — هر ۱۹ ابزار
+- پروفایل
+
+**داخل مینی‌اپ**
+
+- جست‌وجو و مرور پروژه‌ها
+- پروندهٔ مخزن
+- گفت‌وگو با دستیار
+- ساخت پروژهٔ کامل
+- ساخت ورک‌فلو
+- ورود با حساب تلگرام خودت
+
+</details>
+
+<details>
+<summary><b>تجربهٔ کاربری و نکته‌ها</b> — جزئیاتی که حس خوب می‌سازند (10)</summary>
+
+- ریچ‌مسیج در همهٔ بخش‌ها
+- متن هر صفحه دقیقاً بر اساس دکمه‌هایش
+- بازگشت بدون اجرای دوبارهٔ عملیات
+- حالت inline در هر چت — `/inline`
+- شروع سریع با لینک یا owner/repo
+- موضوع یا سؤال مستقیم
+- شناسهٔ من — `/id`
+- پاک‌کردن حالت نیمه‌تمام — `/reset`
+- دربارهٔ ربات — `/about`
+- شروع — `/start`
+
+</details>
+
+</div>
+
+<div align="center">
+```mermaid
+flowchart LR
+  U[Telegram user] --> W[Cloudflare Worker]
+  W --> GH[GitHub API]
+  W --> D1[(D1)]
+  W --> KV[(KV)]
+  W --> Q[Queues]
+  W --> AI[Workers AI]
+```
 </div>
 
 <div dir="rtl">
 
-```text
-«یک کتابخانهٔ صف در Go»      →  جست‌وجوی معنایی (بدون کلیدواژه)
-vuejs/core                  →  پرونده: ۱۲ تب · امنیت · جامعه · رشد
-/repochat oven-sh/bun       →  پرسش‌وپاسخ از محتوای مخزن، با استناد
-/hub → رویداد آزمایشی        →  پیش‌نویس پست کانال → ✅ انتشار
-```
-
-## قابلیت‌ها
-
-| بخش | قابلیت |
-|---|---|
-| **کشف** | جست‌وجوی هیبرید برداری + متنی با RRF · `trending` روزانه/هفتگی/ماهانه/همیشه با رشد واقعی · دسته‌بندی، گنج‌های پنهان، کشف وزن‌دار، فید شخصی |
-| **تحلیل** | ۱۲ تب از یک کوئری GraphQL: رشد ۳۰ روزه، ضریب اتوبوس، نرخ مرج، دارایی‌های انتشار، CI، امنیت · مقایسهٔ مخازن · نمودار · مرور فایل داخل تلگرام |
-| **هوش مصنوعی** | ۱۱ مدل در ۳ رده + ردهٔ چندمدلی (موازی → داور → سنتز) · چت با مخزن (RAG با منبع) · ترجمهٔ README با حفظ ساختار، صفحه‌بندی تا آخر · ورک‌فلو، بازبینی PR، توضیح کد |
-| **دانلود و امنیت** | دانلود مستقیم با کش و تقسیم جریانی · اسکن وابستگی با OSV · شکار کلید لو‌رفته · CVE · تبدیل پکیج (deb ⇄ rpm ⇄ pacman ⇄ apk) |
-| **ابزار** | IP/DNS/ASN/TLS، CIDR، JWT، هش، UUID، کرون، رجکس، SemVer · رادار شبکه |
-| **حساب** | پروفایل، XP، نشان، رتبهٔ هفتگی، ارجاع، داشبورد ۳۰ روزه · `/keys` استخر کلیدهای اهدایی (تست قبل از پذیرش، حذف خودکار کلید مرده) · `/connect` اتصال گیت‌هاب با توکن کم‌دسترسی |
-| **رابط** | ۵ زبان کامل — fa · en · ar · ru · zh · حالت inline · **سند Rich در تمام ربات**: همهٔ صفحه‌ها (هر پیامی که با `reply` می‌رود) به‌طور خودکار به سند تبدیل می‌شوند — تیتر، فهرست، نقل‌قول، کد — با fallback خودکار به متن ساده (تقسیم پیام‌های بلند و نجات ویرایش‌های ناموفق) · منوی دوصفحه‌ای · لایهٔ اموجی پریمیوم (custom emoji در متن‌ها و آیکون دکمه‌ها با fallback خودکار) |
-
-## هاب رویدادمحور
-
-قاعدهٔ معماری یک جمله است: **سرویس جدید → کانکتور → رویداد + اکشن → گذرگاه مشترک.** هیچ قابلیتی به روتر ربات چسبانده نمی‌شود.
-
-```mermaid
-flowchart LR
-  A["منابع بیرونی<br/>GitHub · RSS · HTTP · Telegram"] --> B["کانکتور<br/>وبهوک یا پولینگ ۱۵ دقیقه"]
-  B --> C["پاکت رویداد یکسان<br/>trace_id · source · type · payload"]
-  C --> D["ورک‌فلو<br/>۱۳ نوع گره · اجرای مجدد از دروازه"]
-  D --> E["محتوا<br/>Content Graph · DNA · STALE"]
-  E --> F{"دروازهٔ تأیید"}
-  F -->|✅| G["انتشار — دقیقاً یک‌بار"]
-  F -->|✏️| E
-  F -->|🗑| H["خاتمه، بدون انتشار"]
-```
-
-| لایه | نقش |
-|---|---|
-| `event.ts` | پاکت یکسان + `trace_id`؛ وبهوک و پولینگ یک رویداد تولید می‌کنند، پس پایین‌دست منبع را نمی‌شناسد |
-| `connectors.ts` | github · rss · http · telegram — تست واقعی، دریافت دستی، کش شرطی |
-| `engine.ts` | ۱۳ گره: trigger · ai · compose.release · http · transform · condition · policy · content · approval · connector · notify · delay · stop |
-| `policy.ts` | تکرار (شباهت متنی)، خفه‌سازی، ساعات سکوت، اجازهٔ انتشار |
-| `content.ts` | نسخه‌بندی، Content DNA، تشخیص STALE |
-| `editor.ts` | متن کانال: هدر، نقل‌قول، خط دانلود، **یک دکمه برای هر دارایی + دکمهٔ پروژه** |
-| `hooks.ts` | دریافت‌کنندهٔ وبهوک: HMAC-SHA256 (GitHub/Stripe/عمومی)، مقایسهٔ زمان‌ثابت، رد رویداد تکراری |
-| `gateway.ts` | `/v1/chat/completions` و `/v1/models` سازگار با OpenAI، احراز کلید، استریم SSE |
-| `files.ts` · `media.ts` · `knowledge.ts` | کالبدشکافی فایل · کاور SVG + پرامپت + alt · گراف دانش و جست‌وجوی معنایی |
-| `mesh.ts` · `mission.ts` | چند مدل با داور و سنتز · یک جملهٔ طبیعی → ورک‌فلوی اجرایی |
-| `deploy.ts` | راه‌اندازی یک‌کلیکی روی حساب کلودفلرِ خودِ کاربر: توکن → منابع → مهاجرت → آپلود → وبهوک → سلامت |
-
-**تضمین‌ها**
-
-- **دقیقاً یک انتشار:** تأیید انسانی مسیر را پیش از ارسال مصرف می‌کند؛ پست تکراری ممکن نیست (تست زنده: از مسیر تأیید، یک `sendMessage`).
-- **۴۰۱ پیش از پارس:** امضای نامعتبر پیش از خواندن بدنه رد می‌شود؛ مقایسهٔ امضا زمان‌ثابت است.
-- **بدون سرور جانبی:** بردارها (۱۰۲۴ بعدی `bge-m3`) داخل D1 ذخیره می‌شوند و شباهت کسینوسی در SQL محاسبه می‌شود؛ جست‌وجوی معنایی به Vectorize وابسته نیست.
-- **پایداری فراخوانی‌ها:** Telegram 429/5xx با احترام به `retry_after` دوباره تلاش می‌شود؛ در AI، مدارشکن با سقف نویرون روزانه و زنجیرهٔ جایگزین مدل‌ها.
-- **قفل سشن:** هر کاربر یک Durable Object دارد؛ دو درخواست هم‌زمان یک وضعیت را خراب نمی‌کنند.
-
-## معماری
-
-```mermaid
-flowchart TB
-  TG["Telegram<br/>/tg/&lt;secret&gt; · inline"] --> W
-  GH["GitHub<br/>/hooks/github/&lt;key&gt;"] --> W
-  EXT["سایر سرویس‌ها<br/>/hooks/&lt;source&gt; · /hub/ingest"] --> W
-  W["Worker — TypeScript · ۹۳ فرمان · ۴۰۵ کلید · ۵ زبان"]
-  W --> D1[("D1 · ۳۳ جدول")]
-  W --> KV[("KV · CACHE + STATE")]
-  W --> Q["Queues + DLQ"]
-  W --> DO["Durable Object<br/>سشن و قفل"]
-  W --> AI["Workers AI · ۱۱ مدل"]
-  W --> GW["/v1/* — دروازهٔ OpenAI"]
-  CRON["Cron: */15 · ساعتی · ۰۶:۰۰"] --> W
-```
-
-`/health` بایندینگ‌ها را گزارش می‌دهد، `/health?deep=<secret>` هشت probe واقعی (D1 · KV · Telegram · GitHub · AI · بردار · صف · DO) و `/health?cron=1` ضربان زمان‌بند را.
-
-## اعداد
-
-| | |
-|---|---|
-| سطح ربات | ۹۳ فرمان · ۴۰۵ کلید دکمه‌ای · ۵ زبان · ۳ کرون |
-| کد | ۶۵ فایل TypeScript · ~۲۰٬۸۰۰ خط · ۲۲ ماژول کاربری · ۱۷ ماژول هاب |
-| داده | ۳۳ جدول · ۴۲ ایندکس · ۷۵ دستور اسکیمای تولیدشده |
-| کیفیت | ۲۶۲ تست · ۶ سرویس کلودفلر (Workers · D1 · KV · Queues · DO · AI) |
-
-## راه‌اندازی
+<details>
+<summary><b>راه‌اندازی روی کلودفلر خودت</b></summary>
 
 ```bash
-# ۱) ساده‌ترین راه: از داخل ربات
-#    /hub → ساخت نمونهٔ شخصی → توکن کلودفلر → همه‌چیز خودکار ساخته می‌شود
-
-# ۲) با CI/CD: دو سکرت مخزن را بگذار
-#    CLOUDFLARE_API_TOKEN · CLOUDFLARE_ACCOUNT_ID
-#    هر پوش به main → تست → انتشار → تست سلامت
-
-# ۳) دستی
 git clone https://github.com/imgutss/ghlens-ultra && cd ghlens-ultra
 npm ci
-./scripts/bootstrap.sh     # منابع کلودفلر + اسکیمای D1 + انتشار
-./scripts/set-secrets.sh   # BOT_TOKEN · GITHUB_TOKEN · کلیدهای CF
+./scripts/bootstrap.sh
+./scripts/set-secrets.sh
 npx wrangler deploy
-WORKER_URL=https://ghlens-ultra.<sub>.workers.dev ./scripts/set-webhook.sh
 ```
 
-[`docs/DEPLOY.md`](docs/DEPLOY.md) · [`docs/USAGE-FA.md`](docs/USAGE-FA.md) · [`docs/CF-TOKEN-FA.md`](docs/CF-TOKEN-FA.md)
+جزئیات گام‌به‌گام در **[docs/DEPLOY.md](docs/DEPLOY.md)**؛ فهرست کامل فرمان‌ها در
+**[docs/COMMANDS.md](docs/COMMANDS.md)** و همهٔ قابلیت‌ها در **[docs/FEATURES.md](docs/FEATURES.md)**.
 
-## دروازهٔ کیفیت
-
-```bash
-bash scripts/check.sh
-# gen-schema → schema.gen.ts از schema/d1.sql (۷۵ دستور · ۳۳ جدول · ۴۲ ایندکس)
-# typecheck  → strict، صفر خطا
-# sqlcheck   → تطابق تعداد ? با bind() در هر دستور SQL
-# dup-keys   → یکتایی کلید همهٔ دکمه‌ها
-# cb-audit   → هر کلید دکمه‌ای که صفحه می‌سازد، شاخهٔ روتر دارد
-# selftest   → ۳۴۵ تست الگوریتمی
-```
-
-همین دروازه در CI روی هر push و PR اجرا می‌شود؛ استقرار، پس از انتشار، سلامت و ضربان زمان‌بند را روی نسخهٔ زنده بررسی می‌کند.
-
-## مرزها
-
-| محدودیت | رفتار |
-|---|---|
-| سقف آپلود تلگرام: ۵۰MB | تقسیم جریانی؛ برای مخزن‌های بزرگ‌تر، آفلاود اختیاری به مخزن کمکی Actions |
-| سهمیهٔ روزانهٔ Workers AI | زنجیرهٔ ۱۱ مدلی + کش + استخر کلید کاربران؛ در صورت اتمام، دلیل به کاربر اعلام می‌شود |
-| سقف کرون حساب رایگان: ۵ | این پروژه ۳ کرون مصرف می‌کند |
-| بدون خروجی صوتی | هیچ مسیر TTS یا صدا در ربات وجود ندارد؛ ویسِ ورودی به متن تبدیل می‌شود |
-| تصاویر | فهرست می‌شوند؛ توصیف مدل نمی‌شوند |
-| PDF اسکن‌شده | OCR ندارد؛ نبود متن صریحاً گزارش می‌شود |
-| `/v1/embeddings` | مسیر HTTP ندارد؛ embedding داخلی و ذخیره در D1 است |
-| بیرون از دامنه | ابزار دوکسینگ یا OSINT روی افراد واقعی وجود ندارد |
-
-## چیدمان
-
-```text
-src/
-  index.ts   روتر ۹۳ فرمان · وبهوک · دروازهٔ OpenAI · سلامت · لندینگ
-  tg/        کلاینت Bot API · کیبوردها (۵ زبان)      github/  REST+ETag · GraphQL · ترند · OSV
-  ai/        زنجیرهٔ مدل‌ها · استخر کلید · بردار        core/    D1 · KV · سشن DO · صف · کرون
-  features/  ۲۲ ماژول کاربری                          hub/     ۱۷ ماژول هاب
-schema/d1.sql · scripts/ · actions/pack-repo.yml · docs/
-```
-
-## مجوز
-
-MIT — [LICENSE](LICENSE). داده از APIهای عمومی گیت‌هاب، OSV.dev، RDAP و DNS-over-HTTPS، هر یک تابع شرایط خودش.
+</details>
 
 </div>
 
----
+<div align="center" dir="rtl">
 
-# English
+<img src="docs/assets/avatar.png" width="72" alt="GitHub Lens Ultra">
 
-**GitHub Lens Ultra** — an open-source observatory for Telegram, on Cloudflare Workers: 93 commands, 416 glass labels, 202 routed callback keys, 33 D1 tables, 310 tests, 5 UI languages. **[Bot](https://t.me/Gitguts_bot)** · **[Health](https://ghlens-ultra.gitguts.workers.dev/health)**
+**GitHub Lens Ultra** · ساخته‌شده روی Cloudflare Workers · مجوز [MIT](LICENSE)
 
-**Core** — hybrid semantic + lexical search (1024-dim `bge-m3` embeddings stored **in D1**, cosine similarity in SQL, no Vectorize dependency) · 12-tab dossier from a single GraphQL query (growth, bus factor, merge rate, releases, CI, security) · repo chat with citations · structure-preserving README translation · direct downloads with streaming splits · OSV dependency scans, leaked-key hunting, CVE alerts · package conversion (deb ⇄ rpm ⇄ pacman ⇄ apk).
+**[t.me/Gitguts_bot](https://t.me/Gitguts_bot)**
 
-**AI** — 11 Workers AI models in 3 tiers plus a multi-model jury (parallel → critic → synthesis), a circuit breaker over the daily neuron budget, aggressive deterministic caching, and a donated-key pool that evicts dead keys. An OpenAI-compatible gateway (`/v1/chat/completions`, `/v1/models`, SSE) is exposed with per-key auth.
-
-**Hub** — a new service becomes a connector, then events and actions, then everything rides one bus: connectors (github · rss · http · telegram) emit an identical event envelope with a `trace_id` whether they arrive by webhook or poll, so nothing downstream knows the difference. Workflows run 13 node kinds and resume from the approval gate; content is versioned with DNA and STALE detection; the human gate can publish (exactly once), edit, or reject. The webhook receiver verifies HMAC-SHA256 with a constant-time compare and rejects replays **before** parsing the body. One-click self-hosting provisions KV, D1, Queues, secrets, crons and the Telegram webhook on someone else's Cloudflare account.
-
-**Run it** — From the bot (`/hub → self-host`), via GitHub Actions (two repository secrets), or manually: `npm ci && ./scripts/bootstrap.sh && ./scripts/set-secrets.sh && npx wrangler deploy`. Gate: `bash scripts/check.sh`.
-
-**Limits** — Telegram's 50 MB upload cap (streaming split, optional Actions offload); a daily free Workers AI quota (chained models, caching, user-donated keys); 3 of the account's 5 cron triggers; no audio output of any kind; images catalogued but not model-described; scanned PDFs not OCR'd; no HTTP `/v1/embeddings`; and no doxxing or OSINT tooling on real people.
-
-MIT © 2026 — [LICENSE](LICENSE)
+</div>

@@ -1,5 +1,17 @@
 # Architecture — GitHub Lens Ultra
 
+> Current state (2026-12-30): a single Cloudflare Worker serves the Telegram
+> webhook, inline mode, and the Lens mini app (`/app`). All screens are rich
+> messages; the 12 DeepScout tabs use the same rich system as every other
+> section. Build requests («ساخت پروژه کامل» / «ساخت ورک‌فلو») queue in D1
+> (`guts_jobs`) and results are delivered back through the bot. Scheduled
+> (prepared ahead so sending starts exactly on time), plus queue checks.
+> The free-internet radar (`/netradar`) fetches live data from the GitHub API
+> with a short cache and last-good fallback. Back navigation re-renders the
+> previous display screen only and never re-executes action routes.
+> Feature and command references: [FEATURES.md](FEATURES.md),
+> [COMMANDS.md](COMMANDS.md).
+
 ## 1. Why the edge (and not a VPS)
 
 Every feature of this bot has a hard external limit that only gets worse on a
@@ -33,7 +45,7 @@ IP/ASN lookup), their next plain message is routed there instead of being
 mistaken for a new query. Wizard state lives in a per-user Durable Object, so
 it survives restarts and is shared across colos.
 
-## 3. Data model (D1, 20 tables)
+## 3. Data model (D1)
 
 | Group | Tables | Notes |
 |---|---|---|
@@ -70,7 +82,6 @@ Tier "fast"     → @cf/meta/llama-3.1-8b-instruct   → fallback 3.2-3b
 Tier "smart"    → @cf/meta/llama-3.3-70b-instruct-fp8-fast → 8b → 3b
 Tier "code"     → @cf/qwen/qwen2.5-coder-32b-instruct → 70b → 8b
 Embeddings      → @cf/baai/bge-m3 (1024-dim, cosine)   ← Vectorize index matches
-Speech-to-text  → @cf/openai/whisper-large-v3-turbo    (voice notes)
 Text-to-speech  → @cf/facebook/mms-tts-fas (Persian) → @cf/myshell-ai/melotts
 Optional gateway→ any OpenAI-compatible endpoint (OPENAI_COMPAT_*)
 ```
