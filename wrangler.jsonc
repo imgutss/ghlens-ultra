@@ -1,11 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ghlens-ultra",
-  "main": "src/index.ts",
+  // Production entry is the synced deployed bundle below. Do NOT point main
+  // back to src/index.ts: that old build lacks skills/rich/colored-button/
+  // announcement/Gemini-pool features and deploying it regresses production.
+  "main": "src/worker.bundle.js",
   "compatibility_date": "2024-11-06",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
-  "minify": true,
+  "minify": false,
 
   "observability": { "enabled": true, "head_sampling_rate": 1 },
 
@@ -80,7 +83,9 @@
     "WORKER_URL": "https://ghlens-ultra.gitguts.workers.dev",
     "HELPER_REPO": "",
     "MAX_TG_UPLOAD_MB": "49",
-    "FREE_TIER_DAILY_QUERIES": "200"
+    "FREE_TIER_DAILY_QUERIES": "200",
+    "LENS_CHAT_GATEWAY_URL": "https://ai.nguts.my.id/v1/chat/completions",
+    "LENS_CHAT_MODEL": "gemini-3-flash-preview"
   }
 
   // ───────────────── secrets (wrangler secret put …) ─────────────────
@@ -88,5 +93,7 @@
   // id never appears in the repository.
   // BOT_TOKEN, BOT_USERNAME, GITHUB_TOKEN, GITHUB_WEBHOOK_SECRET,
   // TELEGRAM_WEBHOOK_SECRET, CF_API_TOKEN, CF_ACCOUNT_ID,
-  // DOWNLOAD_SIGNING_KEY, HELPER_REPO_TOKEN (optional)
+  // DOWNLOAD_SIGNING_KEY, ADMIN_KEY, GUTS_BRIDGE_SECRET,
+  // SHOWCASE_CHANNEL, GEMINI_API_KEYS (comma-separated Gemini key pool),
+  // HELPER_REPO_TOKEN (optional). Values are never committed.
 }
